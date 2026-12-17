@@ -1,0 +1,14 @@
+# hamkin.de
+# Suche und KI-Suche: alle zugelassen.
+# Training von KI-Modellen: zugelassen (Entscheidung Wlad offen, Stand 17.12.2026).
+# Zum Sperren des Trainings die Zeilen unten einkommentieren.
+# User-agent: GPTBot
+# User-agent: ClaudeBot
+# User-agent: Google-Extended
+# User-agent: CCBot
+# Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hamkin.de/sitemap.xml
