@@ -109,3 +109,16 @@ footer a { color: var(--muted); margin-left: 18px; }
   nav a:nth-child(3) { display: none; }
   .brand { font-size: 16px; }
 }
+
+/* E-Mail-Anmeldung, an style.css anhängen */
+.abo { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 24px 0 12px; }
+.abo input[type=email] { font: inherit; font-size: 17px; padding: 12px 18px; border: 1px solid var(--line); border-radius: 980px; min-width: 280px; background: #fff; color: var(--ink); }
+.abo input[type=email]:focus { outline: none; border-color: var(--akzent); box-shadow: 0 0 0 3px rgba(0,113,227,.2); }
+.abo .button { border: 0; cursor: pointer; font: inherit; font-size: 17px; }
+.unsichtbar { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.klein { font-size: 14px; }
+@media (max-width: 480px) { .abo input[type=email] { min-width: 0; width: 100%; } .abo .button { width: 100%; } }
+.abo-box { margin-top: 56px; padding: 40px 32px; background: var(--grau); border-radius: 18px; text-align: center; }
+.abo-box h2 { margin-top: 0; }
+#abo { text-align: center; }
+#abo .intro { margin-left: auto; margin-right: auto; }
