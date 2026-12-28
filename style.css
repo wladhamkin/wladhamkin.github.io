@@ -76,7 +76,7 @@ p { margin: 0 0 16px; }
 .liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .liste li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
 .liste .datum { padding-top: 4px; }
-.liste h3 a { color: var(--ink); }
+.liste h3 a { color: var(--link); }
 .liste p { color: var(--muted); margin: 0; }
 .marke { display: none; }
 main.seite { padding: 72px 0 96px; }
@@ -122,3 +122,6 @@ footer a { color: var(--muted); margin-left: 18px; }
 .abo-box h2 { margin-top: 0; }
 #abo { text-align: center; }
 #abo .intro { margin-left: auto; margin-right: auto; }
+
+/* Titel der Newsletter-Ausgaben im Blau der Seite (Wlad 27.12.2026) */
+.kachel h3 a, main.seite h1.ausgabe-titel { color: var(--link); }
